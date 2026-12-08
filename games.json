@@ -184,5 +184,30 @@
     "guide": [
       "Use arrow keys to move the snake"
     ]
+  },
+  {
+    "id": "bloons-td-5",
+    "title": "Bloons TD 5",
+    "creator": "Max Games Studios",
+    "category": ["Strategy"],
+    "thumbnail": "https://www.madkidgames.com/games/bloons-td-5/thumb_2.jpg",
+    "embedUrl": "https://www.madkidgames.com/full/bloons-td-5",
+    "guide": [
+      "Place a Tower",
+      "- Click and drag a tower from the tower tray.",
+      "- Release it at a valid location on the track.",
+      "Upgrade / Target / Sell",
+      "- Click a placed tower to open its bottom panel.",
+      "- Select the desired upgrade, targeting option, or sell button.",
+      "Start / Speed Up a Round",
+      "- Click the blue Play / Fast-forward button.",
+      "Pause / Open Settings",
+      "- Click the Gear button.",
+      "Cancel Placement",
+      "- Press Esc or use the on-screen cancel button in Drop & Lock mode.",
+      "Additional Shortcuts",
+      "- Shift: Repeat tower placement in Click & Drop mode.",
+      "- C: Toggle Chaos on the mode-selection screen."
+    ]
   }
 ]
